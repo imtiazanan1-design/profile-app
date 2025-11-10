@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "profile-app",
+			"path": "../profile-app"
+		}
+	],
+	"settings": {}
+}
